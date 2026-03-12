@@ -1,0 +1,98 @@
+$bg-color: #f8fae7;
+$card-bg: #ffffff;
+$text-primary: #0f172a;
+$text-secondary: #475569;
+$border-color: #e2e8f0;
+$primary: #2563eb;
+$primary-hover: #1d4ed8;
+
+main {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: $bg-color;
+
+  .form-container {
+    width: 380px;
+    background: $card-bg;
+    padding: 35px;
+    border-radius: 10px;
+    border: 1px solid $border-color;
+    box-shadow: 0 10px 25px rgba(8, 8, 8, 0.05);
+
+    h1 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: $text-primary;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+
+      .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+
+        label {
+          font-size: 14px;
+          font-weight: 500;
+          color: $text-secondary;
+        }
+
+        input {
+          width: 100%;
+          padding: 12px 14px;
+          border-radius: 6px;
+          border: 1px solid $border-color;
+          outline: none;
+          font-size: 14px;
+          transition: 0.2s;
+          background: white;
+
+          &:focus {
+            border-color: $primary;
+            box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+          }
+        }
+      }
+
+      .btn {
+        margin-top: 10px;
+        padding: 12px;
+        border-radius: 6px;
+        border: none;
+        background: $primary;
+        color: white;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.2s;
+
+        &:hover {
+          background: $primary-hover;
+        }
+      }
+    }
+
+    p {
+      margin-top: 18px;
+      text-align: center;
+      color: $text-secondary;
+      font-size: 14px;
+
+      .toggleAuthForm {
+        color: $primary;
+        font-weight: 500;
+        text-decoration: none;
+
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+}
